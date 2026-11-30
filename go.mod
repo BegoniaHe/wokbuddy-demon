@@ -3,7 +3,7 @@ module github.com/BegoniaHe/wokbuddy-demon
 go 1.27
 
 require (
-	github.com/redis/go-redis/v9 v9.23.0
+	github.com/redis/go-redis/v9 v9.24.0
 	github.com/refraction-networking/utls v1.8.3-0.20261006222701-ff1b50fbbe9a
 	go.uber.org/goleak v1.3.0
 )
